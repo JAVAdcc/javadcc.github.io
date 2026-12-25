@@ -266,7 +266,7 @@ button {
   gap: 8px;
 }
 
-.inline-links span,
+.inline-links strong,
 .inline-links a,
 .project-line a {
   display: inline-flex;
@@ -275,9 +275,31 @@ button {
   padding: 0 10px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  color: var(--muted);
   font-size: 0.82rem;
   font-weight: 700;
+}
+
+.venue-iclr {
+  color: #174fa5;
+  --venue-bg: #e1edff;
+}
+
+.venue-eccv {
+  color: #99264a;
+  --venue-bg: #fce4ec;
+}
+
+.news-list strong,
+.inline-links strong {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.inline-links strong {
+  background: var(--venue-bg);
+  border-color: transparent;
+  border-radius: 5px;
+  font-size: 0.9rem;
 }
 
 .inline-links a {
